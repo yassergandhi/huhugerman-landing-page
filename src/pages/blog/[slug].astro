@@ -56,6 +56,37 @@ const siguiente = esGramatica ? temas[i + 1] : undefined;
   </main>
 </Layout>
 
+<script>
+  document.querySelectorAll<HTMLElement>('.mapa').forEach(caja => {
+    const boton = caja.querySelector('button');
+    boton?.addEventListener('click', () => {
+      const marco = document.createElement('iframe');
+      marco.src = caja.dataset.src!;
+      marco.title = caja.dataset.titulo!;
+      marco.allowFullscreen = true;
+      boton.replaceWith(marco);
+    });
+  });
+
+  document.querySelectorAll<HTMLElement>('.ejercicio').forEach(caja => {
+    const huecos = [...caja.querySelectorAll('input')];
+    const salida = caja.querySelector('output')!;
+    caja.querySelector('.revisar')?.addEventListener('click', () => {
+      let bien = 0;
+      huecos.forEach(h => {
+        const ok = h.value.trim().toLowerCase() === h.dataset.r;
+        h.classList.toggle('ok', ok);
+        h.classList.toggle('mal', !ok);
+        h.setAttribute('aria-invalid', String(!ok));
+        if (ok) bien++;
+      });
+      salida.textContent = bien === huecos.length
+        ? 'Todo bien.'
+        : `${bien} de ${huecos.length}. Revisa los marcados en rojo.`;
+    });
+  });
+</script>
+
 <style>
   .blog-post {
     padding: 4rem 0 6rem;
@@ -262,6 +293,81 @@ const siguiente = esGramatica ? temas[i + 1] : undefined;
     color: var(--text-mid);
   }
 
+  .post-body :global(.mapa),
+  .post-body :global(.ejercicio) {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+    margin: 0 0 2rem;
+  }
+
+  .post-body :global(.mapa p) {
+    font-family: var(--font-mono);
+    font-size: var(--fs-mono);
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    color: var(--acid);
+    margin-bottom: .75rem;
+  }
+
+  .post-body :global(.mapa iframe) {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border: 0;
+    border-radius: 10px;
+    margin-bottom: .75rem;
+  }
+
+  .post-body :global(.mapa button),
+  .post-body :global(.ejercicio button) {
+    background: var(--acid);
+    color: #080b0f;
+    border: 0;
+    border-radius: 10px;
+    padding: .6rem 1.4rem;
+    margin-right: 1rem;
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    letter-spacing: .06em;
+    cursor: pointer;
+  }
+
+  .post-body :global(.mapa a) { font-size: .9rem; }
+
+  .post-body :global(.ejercicio p) { line-height: 2.5; }
+
+  .post-body :global(.ejercicio input) {
+    max-width: 100%;
+    background: transparent;
+    color: var(--text);
+    border: 0;
+    border-bottom: 2px solid var(--text-soft);
+    font: inherit;
+    text-align: center;
+    padding: 0 .25rem;
+    margin: 0 .15rem;
+    min-height: 0;
+    border-radius: 0;
+    width: auto;
+  }
+
+  .post-body :global(.ejercicio input.ok) { border-color: var(--acid); }
+  .post-body :global(.ejercicio input.mal) { border-color: var(--danger); }
+  .post-body :global(.ejercicio output) { font-size: .95rem; color: var(--text-mid); }
+
+  .post-body :global(strong em),
+  .post-body :global(em strong) { color: var(--acid); }
+
+  .post-body :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+    margin: 0 0 2rem;
+  }
+
   .tema-nav {
     max-width: var(--measure);
     margin: 3rem auto 0;
@@ -295,7 +401,9 @@ const siguiente = esGramatica ? temas[i + 1] : undefined;
   @media (max-width: 640px) {
     .post-body :global(th),
     .post-body :global(td) { padding: .55rem .5rem; }
-    .post-body :global(table) { font-size: .82rem; }
+    .post-body :global(table) { font-size: .76rem; }
+    .post-body :global(th),
+    .post-body :global(td) { overflow-wrap: anywhere; hyphens: auto; padding: .5rem .35rem; }
     .post-body :global(th) { font-size: .62rem; letter-spacing: .03em; }
   }
 </style>

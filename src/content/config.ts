@@ -9,6 +9,7 @@ const blog = defineCollection({
     category: z.enum(['Antes del vuelo', 'Los primeros días', 'Vivir ahí', 'Gramática']),
     tags: z.array(z.string()),
     orden: z.number().optional(),
+    nivel: z.number().optional(),
     canonicalUrl: z.string().url(),
   }),
 });

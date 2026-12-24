@@ -32,6 +32,31 @@
       "source": "/riesgo-financiero",
       "destination": "/riesgo",
       "permanent": true
+    },
+    {
+      "source": "/blog/gramatica-presente",
+      "destination": "/blog/aleman1-02-ich-komme-aus-mexiko",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gramatica-nominativ-akkusativ",
+      "destination": "/blog/aleman1-05-meine-handynummer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gramatica-posesivos",
+      "destination": "/blog/aleman1-05-meine-handynummer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gramatica-separables-modales-imperativo",
+      "destination": "/blog/aleman2-11-wach-auf",
+      "permanent": true
+    },
+    {
+      "source": "/blog/gramatica-perfekt",
+      "destination": "/blog/aleman3-21-stadt-genossen-1",
+      "permanent": true
     }
   ]
 }
