@@ -13,7 +13,7 @@ import Layout from '../layouts/Layout.astro';
       <section class="page-hero">
         <p class="label">Preparación antes del viaje</p>
         <h1>Lo que entrena huhuGERMAN</h1>
-        <p class="subtitle">No más gramática. Preparación para usar el alemán cuando ya no estás en un ejercicio.</p>
+        <p class="subtitle">La gramática está en los apuntes. Aquí va lo otro: usar el alemán cuando ya no estás en un ejercicio.</p>
       </section>
 
       <section class="prob-section">
@@ -60,12 +60,12 @@ import Layout from '../layouts/Layout.astro';
         <blockquote class="accomp-pull">
           No necesitas estudiar alemán en abstracto si el problema ya tiene fecha, lugar y consecuencias.
         </blockquote>
-        <p class="accomp-body">El proceso es personalizado porque parte de tu situación real: qué viene, qué te preocupa y qué conviene preparar antes de exponerte.</p>
+        <p class="accomp-body">Lo que practicamos en clase parte de situaciones reales: qué viene, qué te preocupa y qué conviene preparar antes de exponerte.</p>
       </section>
 
       <section class="timeline-section">
         <h2 class="section-title">Qué está probado</h2>
-        <p class="timeline-intro">Esta preparación no nació de una fórmula importada ni de un curso de formación. Viene de 15 años de observación directa en el aula, trabajo de campo y producción académica verificable.</p>
+        <p class="timeline-intro">Lo que practicamos en clase no nació de una fórmula importada ni de un curso de formación. Viene de 15 años de observación directa en el aula, trabajo de campo y producción académica verificable.</p>
         <div class="timeline">
           <div class="tl-item">
             <span class="tl-year">2011</span>
@@ -90,7 +90,7 @@ import Layout from '../layouts/Layout.astro';
           <div class="tl-item">
             <span class="tl-year">2020</span>
             <div class="tl-body">
-              <p>Tesis de maestría, Maestría en Pedagogía UNAM. Formación docente en DaF: posicionamiento sociocultural, ideología lingüística, Landeskunde y la relación entre lengua, cultura e identidad en el aula. Trabajo de campo con docentes en Hamburgo con beca DAAD, en el Sprachzentrum de la Universität Hamburg.</p>
+              <p>Tesis de maestría, Maestría en Pedagogía UNAM. Formación docente en DaF: posicionamiento sociocultural, ideología lingüística, Landeskunde y la relación entre lengua, cultura e identidad en el aula. Trabajo de campo con docentes en Hamburgo con beca CONACYT, en el Sprachzentrum de la Universität Hamburg.</p>
               <a href="/investigacion" class="tl-link">Ver en trayectoria →</a>
             </div>
           </div>
@@ -111,6 +111,7 @@ import Layout from '../layouts/Layout.astro';
           <div class="limit-item"><span class="limit-no">No</span><p>Tramitación migratoria.</p></div>
           <div class="limit-item"><span class="limit-no">No</span><p>Asesoría legal.</p></div>
           <div class="limit-item"><span class="limit-no">No</span><p>Promesa de fluidez.</p></div>
+          <div class="limit-item"><span class="limit-no">No</span><p>Certificación.</p></div>
           <div class="limit-item"><span class="limit-no">No</span><p>Un catálogo de frases para turistas.</p></div>
           <div class="limit-item"><span class="limit-no">No</span><p>Garantía de resultados.</p></div>
           <div class="limit-item"><span class="limit-no">No</span><p>Sustituto de trámites oficiales, asesoría legal ni decisiones personales.</p></div>
@@ -119,14 +120,14 @@ import Layout from '../layouts/Layout.astro';
 
       <section class="cta-section">
         <div class="ip-note">
-          <p>La lógica interna de la preparación no se publica de manera abierta. Lo que sí es verificable: los principios que la sustentan están documentados en investigación académica publicada entre 2015 y 2026.</p>
+          <p>Lo que practicamos en clase se apoya en principios documentados en investigación académica publicada entre 2015 y 2026. Puedes revisarla.</p>
           <a href="/investigacion" class="ip-link">Ver la trayectoria académica →</a>
         </div>
         <p class="label">Siguiente paso</p>
-        <h2 class="cta-title">Una conversación sobre el caso real</h2>
-        <p class="cta-body">Se revisa la situación concreta antes de diseñar nada. Si aplica, se trabaja desde ahí. Si no aplica, se dice directamente.</p>
+        <h2 class="cta-title">Sigue con las situaciones</h2>
+        <p class="cta-body">Momentos concretos donde se pone a prueba lo que practicamos en clase.</p>
         <div class="cta-group">
-          <a href="/servicios" class="btn-primary">Ver qué incluye la preparación</a>
+          <a href="/escenas" class="btn-primary">Ver situaciones</a>
           <a href="/investigacion" class="btn-secondary">Ver la evidencia académica</a>
         </div>
       </section>
@@ -173,6 +174,9 @@ import Layout from '../layouts/Layout.astro';
   .training-card {
     background: var(--surface); border: 1px solid var(--line);
     border-radius: var(--radius); padding: 1.75rem 2rem;
+  }
+  @media (min-width: 960px) {
+    .training-grid { grid-template-columns: repeat(3, 1fr); }
   }
   h3 { font-size: 1.05rem; color: var(--acid); margin-bottom: .6rem; line-height: 1.3; font-family: var(--font-body); font-weight: 700; }
 

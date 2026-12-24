@@ -52,7 +52,7 @@ const { title, description, canonical, ogTitle, noindex, extraSchema } = Astro.p
 
   <link rel="icon" href="/favicon.ico" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
 
   {canonical && (
     <script type="application/ld+json" set:html={JSON.stringify({
@@ -244,10 +244,10 @@ const { title, description, canonical, ogTitle, noindex, extraSchema } = Astro.p
       </button>
       <nav class="inner-nav" id="siteNavLinks" aria-label="Navegación principal">
         <a href="/">Inicio</a>
-        <a href="/metodo">Preparación</a>
+        <a href="/metodo">Cómo practicamos</a>
         <a href="/escenas">Situaciones reales</a>
-        <a href="/investigacion">Investigación</a>
-        <a href="/servicios">Servicios</a>
+        <a href="/investigacion">Quién soy</a>
+        <a href="/gramatica">Gramática</a>
         <a href="/riesgo">Riesgos reales</a>
         <a href="/blog">Blog</a>
       </nav>
@@ -297,23 +297,19 @@ const { title, description, canonical, ogTitle, noindex, extraSchema } = Astro.p
           <span>huhu</span><span class="german">GERMAN</span>
         </a>
         <nav class="footer-links" aria-label="Navegación footer">
-          <a href="/metodo">Preparación</a>
+          <a href="/metodo">Cómo practicamos</a>
           <a href="/escenas">Situaciones reales</a>
-          <a href="/investigacion">Investigación</a>
-          <a href="/servicios">Servicios</a>
+          <a href="/investigacion">Quién soy</a>
+          <a href="/gramatica">Gramática</a>
           <a href="/riesgo">Riesgos reales</a>
           <a href="/blog">Blog</a>
-          <a href="https://yassergandhi.dev/" target="_blank" rel="noopener noreferrer">yassergandhi.dev</a>
-        </nav>
+          </nav>
       </div>
 
       <small>
         © 2026 huhuGERMAN · Yasser Gandhi Hernández Esquivel<br />
-        Preparación personalizada 1:1 para Alemania. No es una academia. No hay promesas de fluidez.<br />
-        Es prepararte para lo que puede pasar antes de que tengas que resolverlo allá.<br />
-        huhuGERMAN forma parte del ecosistema autoral de Yasser Gandhi Hernández Esquivel.
-        <a href="https://yassergandhi.dev/" target="_blank" rel="noopener noreferrer">yassergandhi.dev</a>
-        trabaja fallas de guía en productos digitales. huhuGERMAN trabaja la brecha entre estudiar alemán y enfrentarlo en Alemania.
+        Apuntes de alemán para mis estudiantes. No es una academia. No hay promesas de fluidez.<br />
+        Aquí no se vende nada ni se piden tus datos.
       </small>
     </div>
   </footer>

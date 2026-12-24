@@ -4,6 +4,11 @@
   "outputDirectory": "dist",
   "redirects": [
     {
+      "source": "/servicios",
+      "destination": "/gramatica",
+      "permanent": true
+    },
+    {
       "source": "/schau-mal",
       "destination": "/escenas",
       "permanent": true

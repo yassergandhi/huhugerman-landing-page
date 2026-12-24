@@ -1,0 +1,363 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout
+  title="Gramática | huhuGERMAN"
+  description="Cinco temas de alemán: el presente, los posesivos, verbos separables y modales, Nominativ y Akkusativ, y el Perfekt."
+  canonical="https://huhugerman.com/gramatica"
+>
+  <main>
+    <div class="container">
+      <section class="page-hero">
+        <p class="label">Apuntes de clase</p>
+        <h1>Gramática</h1>
+        <p class="subtitle">
+          Primero la historia; ahí miras y escuchas. Las tablas van al final, y luego te toca.
+        </p>
+      </section>
+
+      <section class="includes-section">
+        <h2 class="section-title">Temas</h2>
+
+        <div class="service-grid">
+          <a class="service-card featured" href="/blog/gramatica-presente">
+            <span class="service-num">01</span>
+            <h3>El presente</h3>
+            <p class="service-duration">Historia · video · tablas · te toca</p>
+            <p>Di quién eres.</p>
+          </a>
+
+          <a class="service-card" href="/blog/gramatica-nominativ-akkusativ">
+            <span class="service-num">02</span>
+            <h3>Nominativ y Akkusativ</h3>
+            <p class="service-duration">Historia · video · tablas · te toca</p>
+            <p>Quién hace y a quién le toca.</p>
+          </a>
+
+          <a class="service-card" href="/blog/gramatica-posesivos">
+            <span class="service-num">03</span>
+            <h3>Los posesivos</h3>
+            <p class="service-duration">Historia · tablas · te toca</p>
+            <p>De quién es cada cosa.</p>
+          </a>
+
+          <a class="service-card" href="/blog/gramatica-separables-modales-imperativo">
+            <span class="service-num">04</span>
+            <h3>Separables, modales e imperativo</h3>
+            <p class="service-duration">Historia · video · tablas · te toca</p>
+            <p>Lo que se grita viendo un partido.</p>
+          </a>
+
+          <a class="service-card" href="/blog/gramatica-perfekt">
+            <span class="service-num">05</span>
+            <h3>El Perfekt</h3>
+            <p class="service-duration">Historia · video · tablas · te toca</p>
+            <p>Cuenta qué pasó.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="cta-section">
+        <h2 class="cta-title">¿Te quedó una duda?</h2>
+        <p class="cta-body">Llévala a clase.</p>
+        <div class="cta-group">
+          <a href="mailto:yassergandhi.dev@gmail.com" class="btn-primary">Escríbeme</a>
+        </div>
+      </section>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  main {
+    padding: 0 0 5rem;
+  }
+
+  .page-hero {
+    padding: 4rem 0 3rem;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 3rem;
+  }
+  .label {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--acid);
+    margin-bottom: 0.75rem;
+  }
+  h1 {
+    font-size: clamp(3rem, 9vw, 7rem);
+    line-height: 0.95;
+    color: var(--text);
+    margin-bottom: 1rem;
+    letter-spacing: 0.04em;
+  }
+  .subtitle {
+    font-size: 1.1rem;
+    color: var(--text-soft);
+    max-width: 560px;
+  }
+
+  .for-who-section {
+    margin-bottom: 3.5rem;
+    padding-bottom: 3.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .for-who-grid {
+    display: grid;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+  }
+  .for-who-item {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+    padding: 1.1rem 1.25rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+  }
+  .for-mark {
+    font-family: var(--font-display);
+    font-size: 1.3rem;
+    color: var(--acid);
+    flex-shrink: 0;
+    line-height: 1.3;
+  }
+  .for-who-item p {
+    color: var(--text-mid);
+    font-size: 0.93rem;
+    line-height: 1.65;
+    margin: 0;
+    grid-column: unset;
+  }
+  .for-who-note {
+    color: var(--text-soft);
+    font-size: 0.88rem;
+    margin-top: 1rem;
+    font-style: italic;
+  }
+
+  .includes-section {
+    margin-bottom: 3.5rem;
+  }
+  .section-title {
+    font-size: clamp(1.6rem, 4vw, 2.5rem);
+    color: var(--text);
+    margin-bottom: 1.5rem;
+  }
+
+  .service-grid {
+    display: grid;
+    gap: 1rem;
+  }
+  .service-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.75rem 2rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 1.25rem;
+    row-gap: 0.35rem;
+    align-items: start;
+  }
+  .service-card.featured {
+    border-color: rgba(212, 232, 71, 0.25);
+  }
+  .service-num {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    color: var(--text-soft);
+    line-height: 1.1;
+    padding-top: 0.1rem;
+  }
+  h3 {
+    font-size: 1.15rem;
+    color: var(--text);
+    margin-bottom: 0;
+  }
+  .service-duration {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--acid);
+    grid-column: 2;
+    margin-bottom: 0.5rem;
+  }
+  p {
+    color: var(--text-mid);
+    margin-bottom: 0.5rem;
+    grid-column: 2;
+  }
+  .service-note {
+    color: var(--text-soft);
+    font-size: 0.88rem;
+    font-style: italic;
+  }
+
+  .price-section {
+    margin-bottom: 3.5rem;
+  }
+  .price-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 2.5rem;
+    display: grid;
+    grid-template-columns: auto 1px 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+  .price-label {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-soft);
+    margin-bottom: 0.5rem;
+  }
+  .price-value {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    color: var(--acid);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+  .price-note {
+    color: var(--text-soft);
+    font-size: 0.88rem;
+    margin-bottom: 0;
+  }
+  .price-divider {
+    background: var(--line);
+    width: 1px;
+    height: 100%;
+    min-height: 80px;
+  }
+  .price-context p {
+    color: var(--text-mid);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+  .price-context strong {
+    color: var(--text);
+  }
+
+  .cta-section {
+    border-top: 1px solid var(--line);
+    padding-top: 3rem;
+    margin-bottom: 3.5rem;
+  }
+  .cta-title {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    color: var(--text);
+    margin-bottom: 0.75rem;
+  }
+  .cta-body {
+    color: var(--text-soft);
+    max-width: 560px;
+    margin-bottom: 1.5rem;
+  }
+  .cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+  }
+  .cta-alt {
+    font-size: 0.88rem;
+    color: var(--text-soft);
+  }
+  .cta-alt a {
+    color: var(--acid);
+  }
+  .cta-alt a:hover {
+    color: var(--acid-2);
+  }
+
+  .btn-primary {
+    display: inline-block;
+    padding: 0.85rem 2.25rem;
+    background: var(--acid);
+    color: #080b0f;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    letter-spacing: 0.06em;
+    border-radius: 10px;
+  }
+  .btn-primary:hover {
+    background: var(--acid-2);
+    color: #080b0f;
+  }
+  .btn-primary:visited {
+    color: #080b0f;
+  }
+  .btn-secondary {
+    display: inline-block;
+    padding: 0.85rem 2.25rem;
+    border: 1px solid rgba(212, 232, 71, 0.3);
+    color: var(--acid);
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    letter-spacing: 0.06em;
+    border-radius: 10px;
+  }
+  .btn-secondary:hover {
+    border-color: var(--acid);
+    color: var(--acid-2);
+  }
+
+  .not-section {
+    border-top: 1px solid var(--line);
+    padding-top: 2.5rem;
+  }
+  .not-title {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    color: var(--text-soft);
+    margin-bottom: 1.25rem;
+  }
+  .not-grid {
+    display: grid;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .not-item {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    padding: 0.6rem 1rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+  .not-x {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    color: var(--text-soft);
+    min-width: 1.25rem;
+  }
+  .not-item p {
+    color: var(--text-soft);
+    margin-bottom: 0;
+    font-size: 0.9rem;
+  }
+  .not-note {
+    color: var(--text-soft);
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 640px) {
+    .price-card {
+      grid-template-columns: 1fr;
+    }
+    .price-divider {
+      display: none;
+    }
+  }
+</style>

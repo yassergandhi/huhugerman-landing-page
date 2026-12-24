@@ -5,8 +5,8 @@ const riesgoSchema = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "Article",
   "@id": "https://huhugerman.com/riesgo",
-  "headline": "El costo real de llegar a Alemania sin preparación",
-  "description": "Sperrkonto, seguro médico, abandono universitario, barreras institucionales y exclusión social: evidencia estadística del impacto de la vulnerabilidad lingüística en la migración a Alemania.",
+  "headline": "Riesgos reales si te vas a Alemania",
+  "description": "Cuenta bloqueada, seguro médico, trabajo, vivienda, integración, abandono de estudios e idioma al irte a Alemania, con fuentes y fecha de consulta.",
   "url": "https://huhugerman.com/riesgo",
   "inLanguage": "es-MX",
   "author": {"@id": "https://orcid.org/0000-0002-8736-184X"},
@@ -40,7 +40,22 @@ const riesgoSchema = JSON.stringify({
     },
     {
       "@type": "CreativeWork",
-      "name": "InRa-Studie: Wie Rassismus in deutschen Behörden wirkt — Universität Leipzig (2026)",
+      "name": "Kercher, J. (2018). Studienerfolg und Studienabbruch bei Bildungsausländern — DAAD",
+      "url": "https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/der-daad/analysen-studien/veroeffentlichungen_eng_blickpunkt-studienerfolg_und_studienabbruch_bei_bildungausl%C3%A4ndern.pdf"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Wissenschaft weltoffen 2025",
+      "url": "https://doi.org/10.3278/9783763979547"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Integrationskurse: Teilnahme und Finanzierung — Mediendienst Integration (2026)",
+      "url": "https://mediendienst-integration.de/bildung/sprache/wie-viele-personen-nehmen-an-integrationskursen-teil/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "InRa-Studie: fuente del párrafo sobre el idioma en oficinas públicas — Universität Leipzig (2026)",
       "url": "https://www.uni-leipzig.de/newsdetail/artikel/wie-rassismus-in-deutschen-behoerden-wirkt-2026-02-17"
     }
   ]
@@ -48,8 +63,8 @@ const riesgoSchema = JSON.stringify({
 ---
 
 <Layout
-  title="El costo real de llegar a Alemania sin preparación | huhuGERMAN"
-  description="Cuenta bloqueada, seguro médico, vivienda, trabajo, integración. Los números reales de llegar a Alemania sin preparación lingüística. Con fuentes oficiales."
+  title="Riesgos reales si te vas a Alemania | huhuGERMAN"
+  description="Cuenta bloqueada, seguro, trabajo, vivienda, integración y titulación: obstáculos al irte a Alemania, con fuentes y fecha de consulta."
   canonical="https://huhugerman.com/riesgo"
   extraSchema={riesgoSchema}
 >
@@ -58,53 +73,54 @@ const riesgoSchema = JSON.stringify({
 
       <section class="page-hero">
         <p class="label">Riesgo verificable · Fuentes oficiales</p>
-        <h1>El costo real</h1>
-        <p class="subtitle">No es abstracción. Son números con fuentes oficiales. Y cada uno se multiplica cuando el alemán falla en el momento que importa.</p>
+        <h1>Riesgos reales si te vas a Alemania</h1>
+        <p class="subtitle">De intercambio o por tu cuenta, conviene que veas los obstáculos desde el principio. Varios se cruzan con tu alemán, y ese sí lo puedes trabajar desde hoy.</p>
       </section>
 
       <section class="stats-section">
         <div class="stat-grid">
 
           <article class="stat-card">
-            <div class="stat-number">11.904€</div>
+            <div class="stat-number">11,904 €</div>
             <div class="stat-label">Sperrkonto mínimo</div>
-            <p class="stat-desc">Cuenta bloqueada. Requisito para la visa de estudiante en Alemania. Once mil novecientos cuatro euros que entran y el banco libera mensualmente. No están disponibles hasta que el sistema lo permite.</p>
-            <a class="stat-source" href="https://valletta.diplo.de/mt-en/service/05-visaeinreise/2437296-2437296" target="_blank" rel="noopener noreferrer">Deutsche Botschaft 2026 ↗</a>
+            <p class="stat-desc">Lo tienes que demostrar antes de que te den la visa de estudiante. Después el banco te lo suelta por mes: no es dinero que puedas usar de golpe.</p>
+            <a class="stat-source" href="https://valletta.diplo.de/mt-en/service/05-visaeinreise/2437296-2437296" target="_blank" rel="noopener noreferrer">Deutsche Botschaft · Consultado: diciembre de 2026 ↗</a>
           </article>
 
           <article class="stat-card">
-            <div class="stat-number">141–146€</div>
+            <div class="stat-number">141–146 €</div>
             <div class="stat-label">Seguro médico / mes</div>
-            <p class="stat-desc">TK (Techniker Krankenkasse), tarifa estudiante 2026. Obligatorio. Sin el seguro no hay inscripción universitaria. Sin inscripción universitaria no hay visa de estudiante válida.</p>
-            <a class="stat-source" href="https://www.tk.de/en/become-a-member/contribution-foreign-students-german-health-insurance-2038022" target="_blank" rel="noopener noreferrer">TK 2026 ↗</a>
+            <p class="stat-desc">Es obligatorio. Sin seguro no te inscribes, y sin inscripción se complica tu estancia.</p>
+            <a class="stat-source" href="https://www.tk.de/en/become-a-member/contribution-foreign-students-german-health-insurance-2038022" target="_blank" rel="noopener noreferrer">TK 2026 · Consultado: diciembre de 2026 ↗</a>
           </article>
 
           <article class="stat-card danger">
             <div class="stat-number">140 / 280</div>
             <div class="stat-label">Días de trabajo al año</div>
-            <p class="stat-desc">Límite legal para estudiantes internacionales en Alemania: 140 días completos o 280 medios días. El límite legal no es el límite real. El filtro lingüístico reduce el acceso efectivo al mercado laboral.</p>
-            <a class="stat-source" href="https://www.make-it-in-germany.com/en/looking-for-foreign-professionals/entering/admission-labour-market/students" target="_blank" rel="noopener noreferrer">Make it in Germany ↗</a>
+            <p class="stat-desc">Ese es el tope legal para trabajar. Que te lo permitan no significa que te contraten: en la entrevista y en el turno te van a hablar.</p>
+            <a class="stat-source" href="https://www.make-it-in-germany.com/en/looking-for-foreign-professionals/entering/admission-labour-market/students" target="_blank" rel="noopener noreferrer">Make it in Germany · Consultado: diciembre de 2026 ↗</a>
           </article>
 
           <article class="stat-card danger">
-            <div class="stat-number">79%</div>
+            <div class="stat-number">79 %</div>
             <div class="stat-label">Dificultad para encontrar vivienda</div>
-            <p class="stat-desc">Porcentaje de estudiantes internacionales que reporta dificultad. El proceso es en alemán. Los correos son en alemán. Las entrevistas de WG son en alemán. El casero elige al candidato que entiende y responde bien. El depósito puede ser hasta 3× el alquiler mensual (BGB §551).</p>
-            <a class="stat-source" href="https://www.studierendenwerke.de" target="_blank" rel="noopener noreferrer">Studierendenwerke ↗</a>
+            <p class="stat-desc">De quienes buscan un título en la Goethe-Universität Frankfurt, 79 % reporta dificultad para encontrar dónde vivir. Cada correo y cada visita a un cuarto compartido es una conversación que puede salir mal.</p>
+            <a class="stat-source" href="https://aktuelles.uni-frankfurt.de/english/distinct-welcome-culture/" target="_blank" rel="noopener noreferrer">BintHo Study · Uni Frankfurt · Consultado: diciembre de 2026 ↗</a>
           </article>
 
           <article class="stat-card danger">
-            <div class="stat-number">69%</div>
+            <div class="stat-number">69 %</div>
             <div class="stat-label">Dificultad de integración</div>
-            <p class="stat-desc">Porcentaje que reporta dificultad para integrarse con estudiantes alemanes. La English bubble funciona para sobrevivir. No para pertenecer. Las amistades, las referencias laborales, la red social que decide el acceso a oportunidades — todo en alemán.</p>
-            <a class="stat-source" href="https://aktuelles.uni-frankfurt.de/english/distinct-welcome-culture/" target="_blank" rel="noopener noreferrer">BintHo Study · Uni Frankfurt ↗</a>
+            <p class="stat-desc">En la misma universidad, a 69 % le cuesta entrar en contacto con estudiantes alemanes. Con inglés sobrevives; hacer amigos es otra cosa.</p>
+            <a class="stat-source" href="https://aktuelles.uni-frankfurt.de/english/distinct-welcome-culture/" target="_blank" rel="noopener noreferrer">BintHo Study · Uni Frankfurt · Consultado: diciembre de 2026 ↗</a>
           </article>
 
           <article class="stat-card danger">
-            <div class="stat-number">41%</div>
-            <div class="stat-label">No termina la carrera</div>
-            <p class="stat-desc">Porcentaje estimado de estudiantes internacionales que no completa su carrera en Alemania. Las razones son múltiples. La vulnerabilidad lingüística e institucional aparece en casi todas.</p>
-            <a class="stat-source" href="https://www.uni-leipzig.de/newsdetail/artikel/wie-rassismus-in-deutschen-behoerden-wirkt-2026-02-17" target="_blank" rel="noopener noreferrer">InRa-Studie 2026 ↗</a>
+            <div class="stat-number">41 %</div>
+            <div class="stat-label">No se tituló</div>
+            <p class="stat-desc">Entre estudiantes internacionales de Bachelor, según la medición de 2014, que miraba la carrera completa; entre alemanes fue 29 %. Era una estimación con margen amplio, y en 2025 se reconoce que probablemente exageraba. Los datos nuevos, hasta el tercer semestre, dan cerca de 16 % contra 13 %.</p>
+            <a class="stat-source" href="https://static.daad.de/media/daad_de/pdfs_nicht_barrierefrei/der-daad/analysen-studien/veroeffentlichungen_eng_blickpunkt-studienerfolg_und_studienabbruch_bei_bildungausl%C3%A4ndern.pdf" target="_blank" rel="noopener noreferrer">Kercher, DAAD, julio de 2018, pp. 2 y 4–5 · Consultado: diciembre de 2026 ↗</a>
+            <a class="stat-source" href="https://doi.org/10.3278/9783763979547" target="_blank" rel="noopener noreferrer">Wissenschaft weltoffen 2025, p. 52 · Consultado: diciembre de 2026 ↗</a>
           </article>
 
         </div>
@@ -113,41 +129,52 @@ const riesgoSchema = JSON.stringify({
       <section class="argument-section">
         <h2>La pregunta real</h2>
         <div class="argument-body">
-          <p>Ya tomaste la decisión más difícil: irte a Alemania.</p>
-          <p>El Sperrkonto está en proceso. El vuelo reservado. Los papeles avanzando.</p>
-          <p>La pregunta que queda no es si prepararse.</p>
-          <p class="big-question">Es si vale más prepararse ahora o aprenderlo allá, en el momento equivocado.</p>
-          <p>Cada uno de estos indicadores —vivienda, integración, trabajo, permanencia— se ve afectado directamente por la capacidad de sostener el alemán cuando importa. No el alemán del libro. El alemán del Ausländeramt, del casero, del compañero de WG, del jefe del Minijob.</p>
-          <p>La preparación no elimina estos riesgos. Los reduce. Antes de que el costo sea difícil de revertir.</p>
+          <p>Ya tomaste una decisión grande: irte. Estás juntando el dinero, sacando papeles, viendo vuelos.</p>
+          <p>Falta una pregunta:</p>
+          <p class="big-question">¿Qué vas a hacer cuando no entiendas?</p>
+          <p>Mejor pensarla antes de subirte al avión.</p>
+          <p>¿Por qué alguien deja la carrera? En 2018 el DAAD reconocía que en Alemania casi no se había investigado. Con lo que se sabía de otros países y lo que reportaban las universidades, apuntaba a cuatro cosas: el idioma, el dinero, la falta de integración social y académica, y una idea equivocada de cómo se estudia allá. Para quienes venían de Europa del Este, África o América Latina, la cifra de 2014 iba de 38 a 43 %.</p>
+          <p>El idioma pesa desde la solicitud. En 2024, de los motivos de rechazo en la revisión formal de uni-assist, 15 % fue alemán insuficiente. (<a href="https://doi.org/10.3278/9783763979547" target="_blank" rel="noopener noreferrer">Wissenschaft weltoffen 2025, pp. 48–49 · Consultado: diciembre de 2026 ↗</a>)</p>
+          <p>Y el panorama cambió. En febrero de 2026, Alemania dejó de admitir a quienes querían tomar por su cuenta el curso de integración, donde se aprende alemán. En agosto reabrió solo para algunos grupos y según alcance el dinero. Para 2027 se prevén unos 590 millones de euros, cerca de 45 % menos. Si vas de intercambio, no cuentes con ese curso. (<a href="https://mediendienst-integration.de/bildung/sprache/wie-viele-personen-nehmen-an-integrationskursen-teil/" target="_blank" rel="noopener noreferrer">Mediendienst Integration · Consultado: diciembre de 2026 ↗</a>)</p>
+          <p>El idioma también pesa en la ventanilla. Un estudio sobre oficinas públicas alemanas registra casos de personal que se niega a ayudar por teléfono a quien habla poco alemán, o que contesta de mal modo que ahí solo se habla alemán. (<a href="https://www.uni-leipzig.de/newsdetail/artikel/wie-rassismus-in-deutschen-behoerden-wirkt-2026-02-17" target="_blank" rel="noopener noreferrer">Informe final InRa, «Rassismus in deutschen Institutionen», Leipzig, pp. 58–59 · Consultado: diciembre de 2026 ↗</a>. Es cualitativo, sobre ciertas oficinas y no solo sobre estudiantes.)</p>
+          <p>Para verlo en una persona: DW cuenta el caso de un estudiante indio de maestría, en una universidad privada de Berlín, que trabaja de repartidor para pagar su crédito y aun así termina. En el mismo reportaje, otro estudiante aprende alemán.</p>
+          <div style="position:relative;padding-bottom:56.25%;height:0;margin:2rem 0">
+            <iframe src="https://www.youtube-nocookie.com/embed/F4XtCTS77VY" title="Explotados, agotados y endeudados (DW Español)" loading="lazy" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0"></iframe>
+          </div>
+          <p>Hay cosas que tú no decides, como el presupuesto o cómo te atienden en una oficina. Otras sí. Estudiar alemán no quita los riesgos, pero te da con qué preguntar, confirmar y pedir que te repitan.</p>
         </div>
 
         <div class="cost-items">
           <div class="cost-item">
             <span class="cost-icon">→</span>
-            <p>Un trámite mal entendido puede retrasar semanas de proceso migratorio.</p>
+            <p>Un trámite mal entendido puede atrasarte semanas.</p>
           </div>
           <div class="cost-item">
             <span class="cost-icon">→</span>
-            <p>Un correo al casero con el tono equivocado puede costarte la habitación antes de verla.</p>
+            <p>Un correo al casero en el tono equivocado puede dejarte sin cuarto antes de verlo.</p>
           </div>
           <div class="cost-item">
             <span class="cost-icon">→</span>
-            <p>No saber cómo responder en una entrevista de trabajo puede costarte el Minijob que financiaba el mes.</p>
+            <p>Trabarte en una entrevista puede costarte el trabajo con el que ibas a pagar el mes.</p>
           </div>
           <div class="cost-item">
             <span class="cost-icon">→</span>
-            <p>Moverse solo en inglés puede cerrar las puertas a la red de relaciones que abre oportunidades reales.</p>
+            <p>Quedarte solo en inglés puede cerrarte la puerta a la gente que te habría echado la mano.</p>
+          </div>
+          <div class="cost-item">
+            <span class="cost-icon">→</span>
+            <p>Si todo te lo sabes de memoria, lo primero que se salga del guion te va a agarrar en frío.</p>
           </div>
         </div>
       </section>
 
       <section class="cta-section">
-        <p class="label">Preparación real</p>
+        <p class="label">Para seguir</p>
         <h2 class="cta-title">Antes del vuelo</h2>
-        <p class="cta-body">Una conversación de 20 minutos para evaluar tu caso: cuándo es el viaje, en qué nivel estás, qué situaciones te generan más incertidumbre. Sin compromiso.</p>
+        <p class="cta-body">Sigue con las situaciones y el blog.</p>
         <div class="cta-group">
-          <a href="/servicios" class="btn-primary">Ver cómo funciona</a>
-          <a href="/investigacion" class="btn-secondary">Ver evidencia académica</a>
+          <a href="/escenas" class="btn-primary">Ver situaciones</a>
+          <a href="/blog" class="btn-secondary">Ir al blog</a>
         </div>
       </section>
 
@@ -190,6 +217,9 @@ const riesgoSchema = JSON.stringify({
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 1.25rem;
   }
+  @media (min-width: 960px) {
+    .stat-grid { grid-template-columns: repeat(3, 1fr); }
+  }
   .stat-card {
     background: var(--surface);
     border: 1px solid var(--line);
@@ -206,6 +236,7 @@ const riesgoSchema = JSON.stringify({
     line-height: 1;
     margin-bottom: .35rem;
     letter-spacing: .02em;
+    white-space: nowrap;
   }
   .stat-card.danger .stat-number { color: var(--danger); }
   .stat-label {

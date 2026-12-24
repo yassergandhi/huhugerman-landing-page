@@ -20,7 +20,7 @@ Archivar la oferta no invalida el método, el código ni los aprendizajes del ex
 ## Páginas
 
 - `index.astro` — landing principal;
-- `metodo.astro`, `servicios.astro` — descripción del método y del servicio;
+- `metodo.astro` — cómo se practica; `gramatica.astro` — índice de gramática;
 - `escenas.astro`, `riesgo.astro` — contenido de apoyo;
 - `el-viaje-de-emilio.astro` — referencia a la publicación de 2017;
 - `blog/` — artículos.

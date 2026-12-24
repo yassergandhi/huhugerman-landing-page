@@ -4,25 +4,28 @@ import Layout from '../../layouts/Layout.astro';
 
 const allPosts = await getCollection('blog');
 const posts = allPosts.sort((a, b) =>
-  b.data.pubDate.getTime() - a.data.pubDate.getTime()
+  b.data.pubDate.getTime() - a.data.pubDate.getTime() || (a.data.orden ?? 0) - (b.data.orden ?? 0)
 );
 
-const categories = ['Antes del vuelo', 'Los primeros días', 'Vivir ahí'] as const;
+const categories = ['Antes del vuelo', 'Los primeros días', 'Vivir ahí', 'Gramática'] as const;
 
 const categoryColors: Record<string, string> = {
   'Antes del vuelo':  'rgba(240,196,0,.12)',
   'Los primeros días':'rgba(255,107,85,.12)',
   'Vivir ahí':        'rgba(212,232,71,.12)',
+  'Gramática':        'rgba(212,232,71,.12)',
 };
 const categoryBorders: Record<string, string> = {
   'Antes del vuelo':  'rgba(240,196,0,.35)',
   'Los primeros días':'rgba(255,107,85,.35)',
   'Vivir ahí':        'rgba(212,232,71,.35)',
+  'Gramática':        'rgba(212,232,71,.35)',
 };
 const categoryText: Record<string, string> = {
   'Antes del vuelo':  '#f0c400',
   'Los primeros días':'#ff6b55',
   'Vivir ahí':        '#d4e847',
+  'Gramática':        '#d4e847',
 };
 ---
 
@@ -38,7 +41,7 @@ const categoryText: Record<string, string> = {
         <p class="blog-eyebrow">Archivo de análisis</p>
         <h1>Blog</h1>
         <p class="blog-lead">
-          Artículos sobre el alemán real que te espera en Alemania: la caja del supermercado, la ventanilla del trámite, el vecino que llama a la puerta. Sin motivación superficial. Sin promesas de fluidez.
+          Artículos sobre el alemán real que te espera en Alemania: la caja del supermercado, la ventanilla del trámite, el vecino que llama a la puerta. También los apuntes de gramática. Sin motivación superficial. Sin promesas de fluidez.
         </p>
       </header>
 
