@@ -2,12 +2,12 @@
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 
-const allPosts = await getCollection('blog');
+const allPosts = await getCollection('blog', e => e.data.category !== 'Gramática');
 const posts = allPosts.sort((a, b) =>
   b.data.pubDate.getTime() - a.data.pubDate.getTime() || (a.data.orden ?? 0) - (b.data.orden ?? 0)
 );
 
-const categories = ['Antes del vuelo', 'Los primeros días', 'Vivir ahí', 'Gramática'] as const;
+const categories = ['Antes del vuelo', 'Los primeros días', 'Vivir ahí'] as const;
 
 const categoryColors: Record<string, string> = {
   'Antes del vuelo':  'rgba(240,196,0,.12)',
@@ -30,8 +30,8 @@ const categoryText: Record<string, string> = {
 ---
 
 <Layout
-  title="Blog — huhuGERMAN"
-  description="Artículos sobre el alemán real que te espera en Alemania: supermercados, trámites, vivienda, convivencia. Sin promesas de fluidez. Solo preparación concreta."
+  title="Blog | huhuGERMAN"
+  description="Lecturas sobre lo que te puedes encontrar en Alemania: supermercado, trámites, vivienda y convivencia, con frases para responder."
   canonical="https://huhugerman.com/blog"
 >
   <main class="blog-index">
@@ -41,7 +41,7 @@ const categoryText: Record<string, string> = {
         <p class="blog-eyebrow">Archivo de análisis</p>
         <h1>Blog</h1>
         <p class="blog-lead">
-          Artículos sobre el alemán real que te espera en Alemania: la caja del supermercado, la ventanilla del trámite, el vecino que llama a la puerta. También los apuntes de gramática. Sin motivación superficial. Sin promesas de fluidez.
+          Artículos sobre el alemán real que te espera en Alemania: la caja del supermercado, la ventanilla del trámite, el vecino que llama a la puerta. Sin motivación superficial. Sin promesas de fluidez.
         </p>
       </header>
 

@@ -6,16 +6,20 @@ category: "Gramática"
 nivel: 1
 orden: 4
 tags: ["gramática", "Alemán 1"]
-canonicalUrl: "https://huhugerman.com/blog/aleman1-03-ich-spreche-spanisch"
+canonicalUrl: "https://huhugerman.com/gramatica/aleman-1"
 ---
 
-Hasta el momento hemos aprendido a saludar y despedirnos y a presentarnos con el verbo heißen y con algunas W-Fragen. Ahora, necesitamos aprender a decir qué idiomas hablamos, y podríamos agregar cuál es nuestra lengua materna (***Muttersprache***). <!-- VIDEO PENDIENTE: qué idiomas hablas -->
+Hasta el momento hemos aprendido a saludar y despedirnos y a presentarnos con el verbo heißen y con algunas W-Fragen. Ahora, necesitamos aprender a decir qué idiomas hablamos, y podríamos agregar cuál es nuestra lengua materna (***Muttersprache***).
+
+<div class="video">
+  <iframe src="https://www.youtube-nocookie.com/embed/cS_aH5wJGME" title="How Many Languages Do Germans Speak? (Easy German)" loading="lazy" allowfullscreen></iframe>
+</div>
 
 Observa cómo cambia el verbo.
 
-Tenemos que considerar dos aspectos: el primero, es que el verbo sprechen es un verbo irregular, esto significa que la segunda y tercera persona del singular, es decir, tú y él/ella, respectivamente, cambia la primera vocal e → i. En las siguientes dos tablas aprenderemos [la conjugación del verbo regular e irregular](https://www.verbformen.de/). Un verbo en infinitivo en alemán, generalmente termina en -en, como el verbo kommen o el verbo sprechen. Para conjugarlo, sólo hay que eliminar la [desinencia](http://www.edu.xunta.gal/centros/ceipmanuelrespino/node/821) -en y agregar lo siguiente:
+Tenemos que considerar dos aspectos: el primero, es que el verbo sprechen es un verbo irregular, esto significa que la segunda y tercera persona del singular, es decir, tú y él/ella, respectivamente, cambia la primera vocal e → i. En las siguientes dos tablas aprenderemos [la conjugación del verbo regular e irregular](https://www.verbformen.de/). Un verbo en infinitivo en alemán, generalmente termina en -en, como el verbo kommen o el verbo sprechen. Para conjugarlo, sólo hay que eliminar la desinencia -en y agregar lo siguiente:
 
-### Terminaciones
+#### Terminaciones
 
 | Personalpronomen | Endung |
 |---|---|
@@ -26,7 +30,7 @@ Tenemos que considerar dos aspectos: el primero, es que el verbo sprechen es un 
 | ihr | -t |
 | sie/Sie | -en |
 
-### Verbo regular: kommen
+#### Verbo regular: kommen
 
 | Personalpronomen | Konjugation |
 |------------------|-------------|
@@ -37,7 +41,7 @@ Tenemos que considerar dos aspectos: el primero, es que el verbo sprechen es un 
 | ihr              | komm**t**   |
 | sie/Sie          | komm**en**  |
 
-### Verbo irregular: sprechen
+#### Verbo irregular: sprechen
 
 | Personalpronomen | Konjugation  |
 |------------------|--------------|

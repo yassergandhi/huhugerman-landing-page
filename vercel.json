@@ -35,27 +35,152 @@
     },
     {
       "source": "/blog/gramatica-presente",
-      "destination": "/blog/aleman1-02-ich-komme-aus-mexiko",
+      "destination": "/gramatica/aleman-1#aleman1-02-ich-komme-aus-mexiko",
       "permanent": true
     },
     {
       "source": "/blog/gramatica-nominativ-akkusativ",
-      "destination": "/blog/aleman1-05-meine-handynummer",
+      "destination": "/gramatica/aleman-1#aleman1-05-meine-handynummer",
       "permanent": true
     },
     {
       "source": "/blog/gramatica-posesivos",
-      "destination": "/blog/aleman1-05-meine-handynummer",
+      "destination": "/gramatica/aleman-1#aleman1-05-meine-handynummer",
       "permanent": true
     },
     {
       "source": "/blog/gramatica-separables-modales-imperativo",
-      "destination": "/blog/aleman2-11-wach-auf",
+      "destination": "/gramatica/aleman-2#aleman2-11-wach-auf",
       "permanent": true
     },
     {
       "source": "/blog/gramatica-perfekt",
-      "destination": "/blog/aleman3-21-stadt-genossen-1",
+      "destination": "/gramatica/aleman-3#aleman3-21-stadt-genossen-1",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-00-willkommen",
+      "destination": "/gramatica/aleman-1#aleman1-00-willkommen",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-01-begruessungen",
+      "destination": "/gramatica/aleman-1#aleman1-01-begruessungen",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-02-ich-komme-aus-mexiko",
+      "destination": "/gramatica/aleman-1#aleman1-02-ich-komme-aus-mexiko",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-03-ich-spreche-spanisch",
+      "destination": "/gramatica/aleman-1#aleman1-03-ich-spreche-spanisch",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-04-ich-arbeite-als-lehrer",
+      "destination": "/gramatica/aleman-1#aleman1-04-ich-arbeite-als-lehrer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-05-meine-handynummer",
+      "destination": "/gramatica/aleman-1#aleman1-05-meine-handynummer",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-06-kein-guter-empfang",
+      "destination": "/gramatica/aleman-1#aleman1-06-kein-guter-empfang",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-07-sim-card-kaufen",
+      "destination": "/gramatica/aleman-1#aleman1-07-sim-card-kaufen",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman2-11-wach-auf",
+      "destination": "/gramatica/aleman-2#aleman2-11-wach-auf",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman2-12-brandenburger-tor",
+      "destination": "/gramatica/aleman-2#aleman2-12-brandenburger-tor",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman2-13-dussmann",
+      "destination": "/gramatica/aleman-2#aleman2-13-dussmann",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman2-14-imbiss-und-edeka",
+      "destination": "/gramatica/aleman-2#aleman2-14-imbiss-und-edeka",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman2-20-wochenende-gechillt",
+      "destination": "/gramatica/aleman-2#aleman2-20-wochenende-gechillt",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman3-21-stadt-genossen-1",
+      "destination": "/gramatica/aleman-3#aleman3-21-stadt-genossen-1",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman3-21-stadt-genossen-2",
+      "destination": "/gramatica/aleman-3#aleman3-21-stadt-genossen-2",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman3-22-tempelhof",
+      "destination": "/gramatica/aleman-3#aleman3-22-tempelhof",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-08-vier-geschwister",
+      "destination": "/gramatica/aleman-1#aleman1-08-vier-geschwister",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-09-meine-interessen",
+      "destination": "/gramatica/aleman-1#aleman1-09-meine-interessen",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-10-lieblingsdinge",
+      "destination": "/gramatica/aleman-1#aleman1-10-lieblingsdinge",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman1-11-der-schluss",
+      "destination": "/gramatica/aleman-1#aleman1-11-der-schluss",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman2-15-eine-aufladung",
+      "destination": "/gramatica/aleman-2#aleman2-15-eine-aufladung",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman2-16-aktivitaeten-im-freien",
+      "destination": "/gramatica/aleman-2#aleman2-16-aktivitaeten-im-freien",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman2-17-currywurst-und-gluehwein",
+      "destination": "/gramatica/aleman-2#aleman2-17-currywurst-und-gluehwein",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman2-18-keine-fotos",
+      "destination": "/gramatica/aleman-2#aleman2-18-keine-fotos",
+      "permanent": true
+    },
+    {
+      "source": "/blog/aleman2-19-haare-schneiden",
+      "destination": "/gramatica/aleman-2#aleman2-19-haare-schneiden",
       "permanent": true
     }
   ]

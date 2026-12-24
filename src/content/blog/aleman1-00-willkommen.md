@@ -6,10 +6,8 @@ category: "Gramática"
 nivel: 1
 orden: 1
 tags: ["gramática", "Alemán 1"]
-canonicalUrl: "https://huhugerman.com/blog/aleman1-00-willkommen"
+canonicalUrl: "https://huhugerman.com/gramatica/aleman-1"
 ---
-
-<!-- VIDEO PENDIENTE: introducción al curso -->
 
 Este episodio cero (***null***) es la introducción a nuestro curso de alemán práctico y cotidiano. Te permitirá familiarizarte con la manera en que aprenderemos alemán en huhuGERMAN, de manera autónoma y guiada.
 

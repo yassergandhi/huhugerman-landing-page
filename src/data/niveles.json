@@ -1,0 +1,123 @@
+[
+  {
+    "n": 1,
+    "titulo": "Alemán 1: in der Universität",
+    "intro": "Seguramente tus primeros días en Alemania los pasarás en la universidad. Para comenzar una conversación necesitarás poder hablar sobre ti (<strong><em>Ich</em></strong>) y tu familia (<strong><em>Familie</em></strong>). Estos temas corresponden al nivel A1.1 del Marco Común Europeo de Referencia (MCER).",
+    "temas": {
+      "aleman1-00-willkommen": {
+        "semana": "Start",
+        "temas": "Cómo vamos a aprender"
+      },
+      "aleman1-01-begruessungen": {
+        "semana": "Woche 1",
+        "temas": "Saludos, pronombres, presente"
+      },
+      "aleman1-02-ich-komme-aus-mexiko": {
+        "semana": "Woche 1",
+        "temas": "W-Fragen, números, orden de la frase"
+      },
+      "aleman1-03-ich-spreche-spanisch": {
+        "semana": "Woche 2",
+        "temas": "Verbos irregulares, idiomas y países"
+      },
+      "aleman1-04-ich-arbeite-als-lehrer": {
+        "semana": "Woche 3",
+        "temas": "sein, profesiones, plural"
+      },
+      "aleman1-05-meine-handynummer": {
+        "semana": "Woche 4",
+        "temas": "der, die, das y posesivos"
+      },
+      "aleman1-06-kein-guter-empfang": {
+        "semana": "Woche 5",
+        "temas": "Nominativ, Akkusativ, kein"
+      },
+      "aleman1-07-sim-card-kaufen": {
+        "semana": "Woche 6",
+        "temas": "Primeros modales"
+      },
+      "aleman1-08-vier-geschwister": {
+        "semana": "Woche 7",
+        "temas": "Familia, haben + Akkusativ"
+      },
+      "aleman1-09-meine-interessen": {
+        "semana": "Woche 8",
+        "temas": "mögen, gern, nicht"
+      },
+      "aleman1-10-lieblingsdinge": {
+        "semana": "Woche 9",
+        "temas": "Lieblings-, singular y plural"
+      },
+      "aleman1-11-der-schluss": {
+        "semana": "Woche 10",
+        "temas": "Resumen del nivel"
+      }
+    }
+  },
+  {
+    "n": 2,
+    "titulo": "Alemán 2: Entdecke die Stadt!",
+    "intro": "Después querrás conocer la ciudad e interactuar con las personas para pedir comida (<strong><em>Essen</em></strong>) en el supermercado (<strong><em>Supermarkt</em></strong>), la cuenta en un restaurante o hablar de tus pasatiempos (<strong><em>Hobbys</em></strong>) y del día a día (<strong><em>Alltag</em></strong>). Nivel A1.2.",
+    "temas": {
+      "aleman2-11-wach-auf": {
+        "semana": "Woche 1",
+        "temas": "Separables, modales, imperativo"
+      },
+      "aleman2-12-brandenburger-tor": {
+        "semana": "Woche 2",
+        "temas": "Lugares, zu + Dativ, horas"
+      },
+      "aleman2-13-dussmann": {
+        "semana": "Woche 3",
+        "temas": "Precios y pagos"
+      },
+      "aleman2-14-imbiss-und-edeka": {
+        "semana": "Woche 4",
+        "temas": "ich hätte gern, comida"
+      },
+      "aleman2-15-eine-aufladung": {
+        "semana": "Woche 5",
+        "temas": "möchten, können, müssen"
+      },
+      "aleman2-16-aktivitaeten-im-freien": {
+        "semana": "Woche 6",
+        "temas": "man y modales"
+      },
+      "aleman2-17-currywurst-und-gluehwein": {
+        "semana": "Woche 7",
+        "temas": "Imperativ"
+      },
+      "aleman2-18-keine-fotos": {
+        "semana": "Woche 8",
+        "temas": "dürfen y prohibiciones"
+      },
+      "aleman2-19-haare-schneiden": {
+        "semana": "Woche 9",
+        "temas": "Akkusativ, Dativ, es gibt"
+      },
+      "aleman2-20-wochenende-gechillt": {
+        "semana": "Woche 10",
+        "temas": "Primer Perfekt"
+      }
+    }
+  },
+  {
+    "n": 3,
+    "titulo": "Alemán 3: Freunde treffen",
+    "intro": "Y por último, seguramente desearás contarles a tus nuevos amigos sobre los lugares que has conocido (<strong><em>Sehenswürdigkeiten</em></strong>) o las actividades que hiciste el fin de semana (<strong><em>Wochenende</em></strong>). En este nivel aprenderás el pasado perfecto (<strong><em>Perfekt</em></strong>). Nivel A2.1.",
+    "temas": {
+      "aleman3-21-stadt-genossen-1": {
+        "semana": "Woche 1",
+        "temas": "Perfekt: auxiliar y participio"
+      },
+      "aleman3-21-stadt-genossen-2": {
+        "semana": "Woche 2",
+        "temas": "Perfekt: más verbos"
+      },
+      "aleman3-22-tempelhof": {
+        "semana": "Woche 3",
+        "temas": "Perfekt y rutas"
+      }
+    }
+  }
+]

@@ -6,14 +6,16 @@ category: "Gramática"
 nivel: 1
 orden: 5
 tags: ["gramática", "Alemán 1"]
-canonicalUrl: "https://huhugerman.com/blog/aleman1-04-ich-arbeite-als-lehrer"
+canonicalUrl: "https://huhugerman.com/gramatica/aleman-1"
 ---
 
 En este cuarto episodio aprenderemos a hablar sobre nuestra profesión. Hasta este punto, tienes que saber ya lo siguiente: los pronombres personales, las conjugaciones de verbos regulares y la construcción de preguntas con las W-Fragen. Nuestra pregunta es la siguiente: Was bist du von Beruf? (¿A qué te dedicas?) y nuestra respuesta es: Ich bin Lehrer von Beruf (Yo soy profesor). Vas a necesitar la conjugación del verbo *sein* (ser o estar), cómo se forman las profesiones, sus artículos y su plural.
 
-<!-- VIDEO PENDIENTE: el verbo sein y las profesiones -->
+<div class="video">
+  <iframe src="https://www.youtube-nocookie.com/embed/HLsZ4jab3nc" title="Als was arbeitest du? Was ist dein Beruf? (Hallo Deutschschule)" loading="lazy" allowfullscreen></iframe>
+</div>
 
-### El verbo sein
+#### El verbo sein
 
 | Persona | sein |
 |---|---|
@@ -28,7 +30,7 @@ En resumen, recuerda que el verbo sein, tiene diferentes traducciones al españo
 
 El alemán es conocido por construir palabras compuestas (***Komposita***), muchas de las cuales no vienen en ningún diccionario, sino que tenemos que ir haciéndonos una imagen mental del acumulado de significados, más que dedicarnos a traducirlos literalmente. Ya lo dijo el buen Borges en su poema *Al idioma alemán*, quien aprendió de manera autodidacta la lengua germana. Búscalo y léelo completo.
 
-### Cómo se arma la oración
+#### Cómo se arma la oración
 
 | Vorfeld | Verb 1 | Mittelfeld | Verb 2 |
 |---|---|---|---|
@@ -38,6 +40,6 @@ El alemán es conocido por construir palabras compuestas (***Komposita***), much
 | 1999 | bin | ich in Mexiko | geboren. |
 | Was | bist | du von Beruf? | |
 
-## Te toca
+### Te toca
 
 Imagínate tu primera clase en Alemania. Di qué eres, qué estudias y pregúntale lo mismo a quien está a tu lado: *Ich bin … von Beruf. Und du?*

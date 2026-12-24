@@ -4,9 +4,9 @@ description: "Pides un Döner y haces las compras: ich hätte gern… y la caja 
 pubDate: 2026-12-24
 category: "Gramática"
 nivel: 2
-orden: 12
+orden: 4
 tags: ["gramática", "Alemán 2"]
-canonicalUrl: "https://huhugerman.com/blog/aleman2-14-imbiss-und-edeka"
+canonicalUrl: "https://huhugerman.com/gramatica/aleman-2"
 ---
 
 Imagínate que salen de Dussmann y tienen hambre, ***aber ihr wollt das Essen zu Hause vorbereiten***, así que van al supermercado.
@@ -17,7 +17,7 @@ Pero en el camino se encuentran varios [Imbiss](https://www.google.com/maps/sear
 
 > Der Kassierer: Guten Tag, was darf es sein?
 
-> Du: Hallo, ich hätte gern einmal einen Döner Kebap mit Käse, einmal eine Falafel, einmal Pommes mit Ketchup. Dazu bitte zweimal Beck's, bitte.
+> Du: Hallo, ich hätte gern einmal einen Döner Kebap mit Käse, einmal eine Falafel, einmal Pommes mit Ketchup. Dazu zweimal Beck's, bitte.
 
 > Der Kassierer: Sonst noch etwas?
 
@@ -31,12 +31,16 @@ Pero en el camino se encuentran varios [Imbiss](https://www.google.com/maps/sear
 
 > Du: Ja...hier.
 
-> Der Kassierer: Danke...Lassen Sie sich schmecken. Du: Vielen Dank.
+> Der Kassierer: Danke...Lassen Sie es sich schmecken.
+
+> Du: Vielen Dank.
 
 > Der Kassierer: Gleichfalls.
 
-Después de comer, tú y Ana se van al supermercado [Edeka](https://www.edeka.de/). Fíjate en cómo es ir de compras y en qué te facilita la interacción en la caja.
+Después de comer, tú y tu amiga (***deine Freundin***) se van al supermercado [Edeka](https://www.edeka.de/). Fíjate en cómo es ir de compras y en qué te facilita la interacción en la caja.
 
-<!-- VIDEO PENDIENTE: qué compraron en Edeka -->
+<div class="video">
+  <iframe src="https://www.youtube-nocookie.com/embed/X09NKF5Suq0" title="Going to the Supermarket in Slow German (Easy German)" loading="lazy" allowfullscreen></iframe>
+</div>
 
 Busca el folleto de ofertas (***Prospekt***) de la semana. ¿Qué comprarías tú para comer? Escribe tu ***Einkaufsliste*** y llévala a clase.

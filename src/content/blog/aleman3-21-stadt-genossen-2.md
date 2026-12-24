@@ -4,20 +4,18 @@ description: "El Perfekt con sein, los casos de hatte y war, y cómo traducirlos
 pubDate: 2026-12-24
 category: "Gramática"
 nivel: 3
-orden: 15
+orden: 2
 tags: ["gramática", "Alemán 3"]
-canonicalUrl: "https://huhugerman.com/blog/aleman3-21-stadt-genossen-2"
+canonicalUrl: "https://huhugerman.com/gramatica/aleman-3"
 ---
 
 Espero que hasta este punto, hayas comprendido que el pasado perfecto en alemán tiene una estructura diferente al español, lo que genera muchas dudas al inicio porque hay que tener presente el Hilfsverb: sein/haben, y recordar que el Partizip II sufre muchos cambios, comparado con el español. Una de las cosas que ocurre al inicio cuando uno intenta hablar en pasado es que se nos olvida poner al final el participio, pero mi recomendación es que digas en español algunas oraciones del pasado siguiendo la construcción del alemán, para que te suene raro y así te vayas habituando a pensar de otra manera. Por ejemplo, en lugar de decir: "No he comido muy bien porque he estado enfermo", según la sintaxis alemana quedaría así: "No he muy bien comido porque he enfermo estado". Como diría Yoda: si alemán aprender quieres, como Yoda hablar debes.
-
-
 
 Por lo pronto, continuemos analizando las oraciones del texto anterior que quedaron pendientes, entonces:
 
 🇩🇪 Ich habe schon viele Aktivitäten gemacht.
 
-### Satz 6
+#### Satz 6
 
 | Vorfeld | Hilfsverb (sein/haben) | Mittelfeld              | Partizip II |
 |---------|------------------------|-------------------------|-------------|
@@ -28,7 +26,7 @@ En el Satz 6, el participio gemacht corresponde para el verbo machen. Si recorda
 
 🇩🇪 Sie sind sehr nett gewesen.
 
-### Satz 7
+#### Satz 7
 
 | Vorfeld | Hilfsverb (sein/haben) | Mittelfeld   | Partizip II |
 |---------|------------------------|--------------|-------------|
@@ -39,7 +37,7 @@ Usamos *sein* como auxiliar del propio *sein* y de *bleiben* (quedarse), además
 
 🇩🇪 Ich bin ins Kino gegangen.
 
-### Satz 8
+#### Satz 8
 
 | Vorfeld | Hilfsverb (sein/haben) | Mittelfeld  | Partizip II |
 |---------|------------------------|-------------|-------------|
@@ -50,7 +48,7 @@ Otro uso del verbo sein es cuando expresamos un desplazamiento de un punto A a u
 
 🇩🇪 Ich bin mit dem Zug nach Hamburg gefahren.
 
-### Satz 9
+#### Satz 9
 
 | Vorfeld | Hilfsverb (sein/haben) | Mittelfeld               | Partizip II |
 |---------|------------------------|--------------------------|-------------|
@@ -59,7 +57,7 @@ Otro uso del verbo sein es cuando expresamos un desplazamiento de un punto A a u
 
 Como dijimos, el verbo sein se usa con verbos que implican un desplazamiento, tal como lo indica fahren (viajar). Si recordamos, fahren es verbo irregular (ich fahre, du fährst, er/sie/es fährt), por lo que el participio terminará en -en. Entonces, agregamos ge- al inicio, eliminamos la desinencia del verbo y agregamos -en, para quedarnos con gefahren. Antes de terminar esta explicación, necesitamos discutir dos oraciones más para comprender el uso del Perfekt en alemán. Al menos para los mexicanos, el pretérito perfecto (he leído) es un tiempo que usamos en menor medida para referirnos a eventos en el pasado, en su defecto, usamos más el pretérito perfecto simple (leí). Este tiempo en alemán se le denomina Präteritum y en el lenguaje hablado lo usamos para los verbos sein y haben.
 
-### Satz 10
+#### Satz 10
 
 | Vorfeld | Hilfsverb (sein/haben) | Mittelfeld  | Partizip II |
 |---------|------------------------|-------------|-------------|
@@ -68,7 +66,7 @@ Como dijimos, el verbo sein se usa con verbos que implican un desplazamiento, ta
 
 A veces, la traducción literal rompe con el entendimiento del idioma, por lo que es mejor apropiarnos de las oraciones como son y no sobreanalizarlas. De manera que la traducción más idónea sería: "Me he divertido mucho" \[¡Y ahora en esta oración nosotros sí usamos el Perfekt, 🤣 \].
 
-### Satz 11
+#### Satz 11
 
 | Vorfeld | Hilfsverb (sein/haben) | Mittelfeld  | Partizip II |
 |---------|------------------------|-------------|-------------|

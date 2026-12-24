@@ -1,0 +1,109 @@
+---
+import { getCollection, render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import PostBody from '../../components/PostBody.astro';
+import Temario from '../../components/Temario.astro';
+import niveles from '../../data/niveles.json';
+
+export async function getStaticPaths() {
+  return niveles.map(nivel => ({ params: { nivel: `aleman-${nivel.n}` }, props: { nivel } }));
+}
+
+const { nivel } = Astro.props;
+const temas = (await getCollection('blog', e => e.data.category === 'Gramática' && e.data.nivel === nivel.n))
+  .sort((a, b) => (a.data.orden ?? 99) - (b.data.orden ?? 99));
+const secciones = await Promise.all(temas.map(async t => ({ ...t, Content: (await render(t)).Content })));
+const paradas = temas.map(t => {
+  const [num, ...resto] = t.data.title.split('. ');
+  return resto.length ? { id: t.slug, num, titulo: resto.join('. ') } : { id: t.slug, num: '✓', titulo: t.data.title };
+});
+const anterior = niveles.find(x => x.n === nivel.n - 1);
+const siguiente = niveles.find(x => x.n === nivel.n + 1);
+---
+
+<Layout
+  title={`${nivel.titulo} | huhuGERMAN`}
+  description={`Apuntes de Alemán ${nivel.n}: cada tema con su escena, sus tablas y lo que te toca hacer.`}
+  canonical={`https://huhugerman.com/gramatica/aleman-${nivel.n}`}
+>
+  <main class="nivel">
+    <div class="container">
+      <Temario linea={nivel.n} nombre={nivel.titulo.split(': ')[1]} paradas={paradas} />
+
+      <header class="cabeza" id="indice">
+        <a class="volver" href="/gramatica">← Gramática</a>
+        <h1>{nivel.titulo}</h1>
+        <p class="nivel-intro" set:html={nivel.intro} />
+      </header>
+
+      <ol class="rejilla" aria-label="Temas del nivel">
+        {secciones.map(({ slug, data }) => {
+          const [num, ...resto] = data.title.split('. ');
+          const numerado = resto.length > 0;
+          return (
+            <li>
+              <a href={`#${slug}`} data-tema={slug}>
+                <span class="semana">{nivel.temas[slug].semana}</span>
+                <span class="num">{numerado ? num : '✓'}</span>
+                <strong>{numerado ? resto.join('. ') : data.title}</strong>
+                <span class="que">{nivel.temas[slug].temas}</span>
+              </a>
+            </li>
+          );
+        })}
+      </ol>
+
+      {secciones.map(({ slug, data, Content }, i) => (
+        <section class="tema" id={slug}>
+          <h2>{data.title}</h2>
+          <p class="tema-desc">{data.description}</p>
+          <PostBody><Content /></PostBody>
+          <nav class="pasos" aria-label="Tema anterior y siguiente">
+            {secciones[i - 1] ? <a href={`#${secciones[i - 1].slug}`}>← {secciones[i - 1].data.title}</a> : <span />}
+            {secciones[i + 1] && <a class="next" href={`#${secciones[i + 1].slug}`}>{secciones[i + 1].data.title} →</a>}
+          </nav>
+        </section>
+      ))}
+
+      <nav class="niveles" aria-label="Otros niveles">
+        {anterior && <a href={`/gramatica/aleman-${anterior.n}`}><span>Antes</span>{anterior.titulo}</a>}
+        {siguiente && <a class="next" href={`/gramatica/aleman-${siguiente.n}`}><span>Sigue</span>{siguiente.titulo}</a>}
+      </nav>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  .nivel { padding: 4rem 0 6rem; }
+  .cabeza, .tema, .niveles { max-width: var(--measure); margin-inline: auto; scroll-margin-top: 5rem; }
+  .volver, .arriba { font-family: var(--font-mono); font-size: var(--fs-mono); text-transform: uppercase; letter-spacing: .1em; color: var(--acid); }
+  .cabeza h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.1; color: var(--text); margin: 1rem 0; }
+  .tema { padding-top: 3rem; margin-top: 3rem; border-top: 1px solid var(--line); }
+  .tema h2 { font-size: clamp(1.6rem, 3.5vw, 2.4rem); line-height: 1.15; color: var(--text); margin-bottom: .5rem; }
+  .tema-desc { color: var(--text-mid); margin-bottom: 1.75rem; }
+  .niveles { margin-top: 4rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .niveles a { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.25rem; font-family: var(--font-display); font-size: 1.25rem; color: var(--text); }
+  .niveles a.next { grid-column: 2; text-align: right; }
+  .niveles span { display: block; font-family: var(--font-mono); font-size: var(--fs-mono); text-transform: uppercase; color: var(--acid); }
+  .nivel-intro { color: var(--text-soft); max-width: 640px; }
+  .nivel-intro :global(strong em) { color: var(--acid); }
+  .rejilla { list-style: none; padding: 0; margin: 2rem auto 0; max-width: var(--measure); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+  .rejilla a { display: grid; grid-template-columns: 1fr auto; align-content: start; gap: .35rem .5rem; height: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .85rem .9rem; color: var(--text); }
+  .rejilla a:hover, .rejilla a:focus-visible { border-color: var(--acid); }
+  .rejilla .num { font-family: var(--font-display); font-size: 1.1rem; color: var(--acid); line-height: 1; }
+  .rejilla .semana { font-family: var(--font-mono); font-size: .65rem; text-transform: uppercase; letter-spacing: .08em; color: var(--text-soft); }
+  .rejilla strong { grid-column: 1 / -1; font-size: .95rem; line-height: 1.25; overflow-wrap: break-word; hyphens: auto; }
+  .rejilla .que { grid-column: 1 / -1; font-size: .78rem; line-height: 1.35; color: var(--text-mid); }
+  .tema { display: none; }
+  .tema:target { display: block; margin-top: 0; padding-top: 0; border-top: 0; }
+  /* con un tema abierto, la página es solo ese tema */
+  :global(body:has(.tema:target)) .cabeza, :global(body:has(.tema:target)) .rejilla { display: none; }
+  @media (max-width: 1179px) { :global(body:has(.tema:target)) .nivel > .container { padding-left: 2.25rem; } }
+  .pasos { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; font-size: .9rem; }
+  .pasos a { color: var(--acid); max-width: 48%; }
+  .pasos .next { text-align: right; margin-left: auto; }
+  @media (max-width: 640px) {
+    .rejilla { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+    .rejilla a { padding: .7rem; }
+  }
+</style>

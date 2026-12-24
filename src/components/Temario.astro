@@ -1,0 +1,135 @@
+---
+interface Props {
+  linea: number;
+  nombre: string;
+  paradas: { id: string; num: string; titulo: string }[];
+}
+const { linea, nombre, paradas } = Astro.props;
+---
+
+<aside class="temario" data-temario>
+  <button type="button" class="abrir" aria-expanded="false" aria-controls="temario-panel">
+    <span class="oculto">Abrir el temario</span>
+    <span class="miga" aria-hidden="true">
+      {paradas.map(p => <i data-miga={p.id}></i>)}
+    </span>
+  </button>
+  <div class="velo" data-cerrar></div>
+  <nav class="panel" id="temario-panel" aria-label="Temario">
+    <p class="cabecera">
+      <b>U{linea}</b><span>{nombre}</span>
+      <button type="button" class="cerrar" data-cerrar aria-label="Cerrar el temario">✕</button>
+    </p>
+    <ol>
+      {paradas.map(p => (
+        <li>
+          <a href={`#${p.id}`} data-parada={p.id} title={p.titulo}>
+            <span class="punto">{p.num}</span>
+            <span class="nombre">{p.titulo}</span>
+          </a>
+        </li>
+      ))}
+    </ol>
+    <a class="mapa-linea" href="#indice">Ver las tarjetas</a>
+  </nav>
+</aside>
+
+<script>
+  const caja = document.querySelector<HTMLElement>('[data-temario]');
+  if (caja) {
+    const panel = caja.querySelector<HTMLElement>('.panel')!;
+    const abrir = caja.querySelector<HTMLButtonElement>('.abrir')!;
+    const ancho = window.matchMedia('(min-width: 1180px)');
+    let reloj: number | undefined;
+
+    // En pantalla grande el temario se pliega a la línea de estaciones tras unos segundos.
+    const desplegar = () => { clearTimeout(reloj); caja.classList.remove('plegado'); };
+    const plegarLuego = () => {
+      clearTimeout(reloj);
+      reloj = window.setTimeout(() => {
+        if (ancho.matches && !panel.matches(':hover') && !panel.querySelector(':focus-visible')) {
+          caja.classList.add('plegado');
+        }
+      }, 4000);
+    };
+
+    const cerrar = () => { caja.classList.remove('abierto'); abrir.setAttribute('aria-expanded', 'false'); };
+
+    const marcar = () => {
+      const id = location.hash.slice(1);
+      caja.querySelectorAll<HTMLElement>('[data-parada]').forEach(a => {
+        if (a.dataset.parada === id) a.setAttribute('aria-current', 'step');
+        else a.removeAttribute('aria-current');
+      });
+      let visto = false;
+      caja.querySelectorAll<HTMLElement>('[data-miga]').forEach(m => {
+        const aqui = m.dataset.miga === id;
+        m.classList.toggle('aqui', aqui);
+        if (aqui) visto = true;
+        m.classList.toggle('pasada', !visto && !!id);
+      });
+      cerrar();
+      desplegar();
+      plegarLuego();
+    };
+
+    abrir.addEventListener('click', () => {
+      caja.classList.add('abierto');
+      abrir.setAttribute('aria-expanded', 'true');
+      panel.querySelector<HTMLElement>('[aria-current], a')?.focus();
+    });
+    caja.querySelectorAll('[data-cerrar]').forEach(b => b.addEventListener('click', () => { cerrar(); abrir.focus(); }));
+    panel.addEventListener('click', e => { if ((e.target as HTMLElement).closest('a')) cerrar(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrar(); });
+    panel.addEventListener('pointerenter', desplegar);
+    panel.addEventListener('pointerleave', plegarLuego);
+    panel.addEventListener('focusin', desplegar);
+    panel.addEventListener('focusout', plegarLuego);
+    window.addEventListener('hashchange', marcar);
+    marcar();
+  }
+</script>
+
+<style>
+  .temario { display: none; }
+  :global(body:has(.tema:target)) .temario { display: block; }
+  .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .panel ol { list-style: none; margin: 0; padding: 0; }
+  .panel li { position: relative; }
+  /* la vía */
+  .panel li:not(:last-child)::after { content: ''; position: absolute; left: 1.05rem; top: 50%; height: 100%; width: 2px; background: var(--line); }
+  .panel a[data-parada] { display: flex; align-items: center; gap: .7rem; padding: .3rem .25rem; color: var(--text-mid); font-size: .84rem; line-height: 1.25; border-radius: var(--radius); }
+  .punto { position: relative; z-index: 1; flex: 0 0 1.7rem; height: 1.7rem; display: grid; place-items: center; border-radius: 50%; border: 2px solid var(--line); background: #0b0e14; font-family: var(--font-mono); font-size: .68rem; color: var(--text-mid); }
+  .panel a[data-parada]:hover, .panel a[data-parada]:focus-visible { color: var(--text); }
+  .panel a[data-parada]:hover .punto { border-color: var(--acid); }
+  .panel a[aria-current] { color: var(--text); font-weight: 600; }
+  .panel a[aria-current] .punto { background: var(--acid); border-color: var(--acid); color: #0b0e14; }
+  .cabecera { display: flex; align-items: center; gap: .6rem; margin: 0 0 .8rem; font-size: .8rem; color: var(--text-soft); }
+  .cabecera b { font-family: var(--font-mono); background: var(--acid); color: #0b0e14; padding: .15rem .45rem; border-radius: 4px; }
+  .cabecera span { flex: 1; }
+  .cerrar { background: none; border: 0; color: var(--text-mid); font-size: 1.1rem; min-width: 2.5rem; min-height: 2.5rem; cursor: pointer; }
+  .mapa-linea { display: inline-block; margin-top: 1rem; font-family: var(--font-mono); font-size: var(--fs-mono); text-transform: uppercase; letter-spacing: .1em; color: var(--acid); }
+
+  /* celular y tableta: miga vertical + pestaña */
+  @media (max-width: 1179px) {
+    .abrir { position: fixed; z-index: 90; left: 0; top: 50%; transform: translateY(-50%); width: 1.6rem; padding: .7rem 0; display: grid; justify-items: center; background: var(--surface); border: 1px solid var(--line); border-left: 0; border-radius: 0 999px 999px 0; cursor: pointer; }
+    .miga { display: grid; justify-items: center; gap: .45rem; }
+    .miga i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); outline: 1px solid var(--text-soft); }
+    .miga i.pasada { background: var(--text-soft); }
+    .miga i.aqui { width: 8px; height: 20px; border-radius: 4px; background: var(--acid); outline: 0; }
+    .velo { position: fixed; inset: 0; z-index: 1190; background: rgb(0 0 0 / .6); opacity: 0; visibility: hidden; transition: .2s; }
+    .panel { position: fixed; z-index: 1200; inset: 0 auto 0 0; width: min(20rem, 86vw); overflow-y: auto; overscroll-behavior: contain; padding: 1.25rem 1rem 2rem; background: #0b0e14; border-right: 1px solid var(--line); transform: translateX(-102%); visibility: hidden; transition: transform .25s, visibility .25s; }
+    .abierto .panel { transform: none; visibility: visible; }
+    .abierto .velo { opacity: 1; visibility: visible; }
+  }
+
+  /* pantalla grande: columna a la izquierda que se pliega */
+  @media (min-width: 1180px) {
+    .abrir, .velo, .cerrar { display: none; }
+    .panel { position: fixed; z-index: 50; left: 1rem; top: 5.5rem; bottom: 1rem; width: min(17rem, calc((100vw - var(--measure)) / 2 - 2rem)); overflow-y: auto; overflow-x: hidden; scrollbar-width: none; transition: width .35s; }
+    .nombre, .cabecera span, .mapa-linea { transition: opacity .25s; }
+    .plegado .panel { width: 3rem; }
+    .plegado .nombre, .plegado .cabecera span, .plegado .mapa-linea { opacity: 0; pointer-events: none; white-space: nowrap; }
+  }
+  @media (prefers-reduced-motion: reduce) { .panel, .velo, .nombre { transition: none !important; } }
+</style>

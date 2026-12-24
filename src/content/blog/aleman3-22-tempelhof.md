@@ -4,9 +4,9 @@ description: "Un sábado en Tempelhof: el camino, la pista y tu tarde, contados 
 pubDate: 2026-12-24
 category: "Gramática"
 nivel: 3
-orden: 16
+orden: 3
 tags: ["gramática", "Alemán 3"]
-canonicalUrl: "https://huhugerman.com/blog/aleman3-22-tempelhof"
+canonicalUrl: "https://huhugerman.com/gramatica/aleman-3"
 ---
 
 Imagínate que antes de comenzar las clases en la universidad (***in der Universität***) platicas con tus compañeros (***mit deinen Kommilitonen***) sobre el fin de semana. Intentas contar lo más detallado posible lo que hiciste, para soltarte más en alemán (***auf Deutsch***).
@@ -17,11 +17,9 @@ Decidiste visitar el antiguo aeropuerto [Tempelhof](https://www.visitberlin.de/d
 
 Vas a contar esto:
 
-<!-- VIDEO PENDIENTE: análisis del texto de Tempelhof y el Perfekt -->
-
 > *Am Samstagmorgen bin ich früh aufgestanden, denn ich wollte Tempelhof besichtigen. Ich habe das Frühstück vorbereitet: Rühreier mit Speck, eine Tasse Kaffee ohne Zucker und Orangensaft. Dann habe ich geduscht und mich sportlich angezogen. Um 10 Uhr bin ich aus der WG losgegangen und mit der U-Bahn von der U Birkenstraße zur U Berliner Straße gefahren. Dort bin ich ausgestiegen und habe den Bus 104 in Richtung Tunnelstraße genommen. Nach 14 Haltestellen bin ich an den Friedhöfen Columbiadamm ausgestiegen. Von dort bin ich ungefähr 12 Minuten zu Fuß bis Tempelhof gelaufen. Es ist ein sehr großer Flughafen. Auf der Landebahn bin ich Rollschuh gelaufen, ich hatte viel Spaß. Ich war ungefähr zwei Stunden dort, dann war ich bei Burger & Döner in der Nähe und habe eine Currywurst mit Cola gegessen. Danach bin ich nach Hause gegangen und habe den ganzen Nachmittag Netflix geschaut. Und was habt ihr am Wochenende gemacht?*
 
-## Haz el camino
+### Haz el camino
 
 <p><a href="https://www.google.com/maps/dir/?api=1&origin=U%20Birkenstra%C3%9Fe%2C%20Berlin&destination=Tempelhofer%20Feld%2C%20Berlin&travelmode=transit" target="_blank" rel="noopener">Ver la ruta en Google Maps ↗</a></p>
 
@@ -55,19 +53,19 @@ Así se veía la pista en 2020:
   <iframe src="https://www.youtube-nocookie.com/embed/6qZqpc6wdas" title="Tempelhof, el aeropuerto abandonado berlinés (Agencia EFE)" loading="lazy" allowfullscreen></iframe>
 </div>
 
-## Cómo lo contaste
+### Cómo lo contaste
 
 Usaste el Perfekt: *haben* o *sein* en segundo lugar y el participio hasta el final. Al principio desespera, porque hay que aguantar toda la frase para saber qué pasó. La mayoría de los verbos va con *haben*; con *sein* van los que indican que te moviste de un lugar a otro (*gehen*, *fahren*, *laufen*) o un cambio de estado (*aufstehen*).
 
 En México casi siempre lo vas a traducir con pretérito: *ich bin gegangen* es «fui». En tu relato hay tres verbos que no van en Perfekt: *wollte*, *hatte* y *war*. Con esos, al hablar, es muy común el Präteritum.
 
-## Si quieres saber más
+### Si quieres saber más
 
 Berlín ha tenido otros aeropuertos: el recién cerrado [Berlin-Tegel](https://www.dw.com/es/berl%C3%ADn-cierra-el-m%C3%ADtico-aeropuerto-de-tegel-hablamos-con-sus-arquitectos/a-55502815) y el nuevo [Berlin Brandenburg «Willy Brandt»](https://ber.berlin-airport.de/de.html).
 
-## Las tablas
+### Las tablas
 
-### Cómo se arma la frase
+#### Cómo se arma la frase
 
 | Inicio | haben / sein | En medio | Participio |
 |---|---|---|---|
@@ -77,7 +75,7 @@ Berlín ha tenido otros aeropuertos: el recién cerrado [Berlin-Tegel](https://w
 | Ich | habe | den Bus 104 | genommen. |
 | Ich | bin | Rollschuh | gelaufen. |
 
-### Cómo se traduce
+#### Cómo se traduce
 
 | Alemán | En español |
 |---|---|
@@ -87,9 +85,9 @@ Berlín ha tenido otros aeropuertos: el recién cerrado [Berlin-Tegel](https://w
 | Ich habe den Bus 104 genommen. | Tomé el autobús 104. |
 | Ich bin Rollschuh gelaufen. | Patiné. |
 
-## Te toca
+### Te toca
 
-Ahora Ana cuenta tu sábado y te habla de *du*. Completa con *haben* o *sein* y con el participio. No se guarda nada.
+Ahora tu amiga (***deine Freundin***) cuenta tu sábado y te habla de *du*. Completa con *haben* o *sein* y con el participio. No se guarda nada.
 
 <div class="ejercicio">
   <p>Am Samstag <input data-r="bist" aria-label="haben o sein" placeholder="" size="4" autocomplete="off" autocapitalize="off" spellcheck="false"> du früh <input data-r="aufgestanden" aria-label="aufstehen" placeholder="aufstehen" size="11" autocomplete="off" autocapitalize="off" spellcheck="false">. Du <input data-r="hast" aria-label="haben o sein" placeholder="" size="4" autocomplete="off" autocapitalize="off" spellcheck="false"> das Frühstück <input data-r="vorbereitet" aria-label="vorbereiten" placeholder="vorbereiten" size="11" autocomplete="off" autocapitalize="off" spellcheck="false">.</p>

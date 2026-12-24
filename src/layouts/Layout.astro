@@ -31,20 +31,18 @@ const { title, description, canonical, ogTitle, noindex, extraSchema } = Astro.p
   {canonical && <link rel="canonical" href={canonical} />}
 
   <link rel="me" href="https://orcid.org/0000-0002-8736-184X" />
-  <meta name="citation_author" content="Hernández Esquivel, Yasser Gandhi" />
-  <meta name="citation_author_institution" content="CELEX, UAM Azcapotzalco" />
 
   <meta property="og:type" content="website" />
   {canonical && <meta property="og:url" content={canonical} />}
   <meta property="og:title" content={ogTitle || title} />
   <meta property="og:description" content={description} />
-  <meta property="og:image" content="https://huhugerman.com/og/huhugerman-riesgo-2026.jpg" />
+  <meta property="og:image" content="https://huhugerman.com/og/apuntes.jpg" />
   <meta property="og:locale" content="es_MX" />
   <meta property="og:site_name" content="huhuGERMAN" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={ogTitle || title} />
   <meta name="twitter:description" content={description} />
-  <meta name="twitter:image" content="https://huhugerman.com/og/huhugerman-riesgo-2026.jpg" />
+  <meta name="twitter:image" content="https://huhugerman.com/og/apuntes.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

@@ -4,9 +4,9 @@ description: "Cuentas tus semanas en Alemania: el Perfekt con haben, frase por f
 pubDate: 2026-12-24
 category: "Gramática"
 nivel: 3
-orden: 14
+orden: 1
 tags: ["gramática", "Alemán 3"]
-canonicalUrl: "https://huhugerman.com/blog/aleman3-21-stadt-genossen-1"
+canonicalUrl: "https://huhugerman.com/gramatica/aleman-3"
 ---
 
 Después de estar unas semanas o meses en Alemania, seguramente, pensaremos en las cosas positivas y negativas que nos ha traído esa aventura. Ya sea que conversemos con un amigo o lo escribamos en un curso de lengua en alemán, tendremos que narrarlas en pasado.
@@ -17,13 +17,15 @@ Imagínate que en la clase de alemán te piden describir cómo ha sido vivir en 
 
 Vas a conocer cómo se forma el ***Perfekt***. Date unas dos semanas para este episodio: aquí va el panorama general.
 
-<!-- VIDEO PENDIENTE: cómo se forma el Perfekt -->
+<div class="video">
+  <iframe src="https://www.youtube-nocookie.com/embed/MwuoEa5NjGo" title="Perfekt: die Satzstruktur einfach erklärt" loading="lazy" allowfullscreen></iframe>
+</div>
 
 Usamos el tiempo Perfekt para describir situaciones en el pasado, su equivalente en español es el pretérito perfecto compuesto o antepresente, por ejemplo, "Después de un par de semanas en Alemania, yo he conocido muchas personas de diferentes países". En español la estructura es: sujeto + verbo auxiliar "haber" + participio + predicado. En cambio, en alemán tenemos que usar uno de los dos verbos auxiliares "sein/haben" y poner el participio después del predicado. Analicemos nuestro Beispiel, primero las oraciones con el auxiliar haben y después las que llevan sein.
 
 🇩🇪 Nach ein paar Wochen in Deutschland habe ich viele Menschen aus verschiedenen Ländern kennengelernt.
 
-### Satz 1
+#### Satz 1
 
 | Vorfeld                                      | Hilfsverb (sein/haben) | Mittelfeld                                   | Partizip II    |
 |----------------------------------------------|------------------------|----------------------------------------------|----------------|
@@ -34,7 +36,7 @@ En la oración anterior, vemos que la posición del participio es diferente en a
 
 🇩🇪 Ich habe auch viele neue Gerichte und Getränke probiert.
 
-### Satz 2
+#### Satz 2
 
 | Vorfeld | Hilfsverb (sein/haben) | Mittelfeld                                 | Partizip II |
 |---------|------------------------|--------------------------------------------|-------------|
@@ -45,7 +47,7 @@ En la oración anterior, nuestro sujeto Ich está en el Vorfeld. Como podemos ob
 
 🇩🇪 Die Stadt hat mir sehr gut gefallen.
 
-### Satz 3
+#### Satz 3
 
 | Vorfeld   | Hilfsverb (sein/haben) | Mittelfeld   | Partizip II |
 |-----------|------------------------|--------------|-------------|
@@ -54,7 +56,7 @@ En la oración anterior, nuestro sujeto Ich está en el Vorfeld. Como podemos ob
 
 🇩🇪 Ich habe viele Anzeigen auf Deutsch in der U-Bahn gelesen.
 
-### Satz 4
+#### Satz 4
 
 | Vorfeld | Hilfsverb (sein/haben) | Mittelfeld                               | Partizip II |
 |---------|------------------------|------------------------------------------|-------------|
@@ -65,7 +67,7 @@ En el Satz 3 tenemos como sujeto a la ciudad, y de ella dependerá la conjugaci�
 
 🇩🇪 Ich habe auch am See übernachtet.
 
-### Satz 5
+#### Satz 5
 
 | Vorfeld | Hilfsverb (sein/haben) | Mittelfeld            | Partizip II  |
 |---------|------------------------|-----------------------|--------------|

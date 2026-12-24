@@ -22,3 +22,9 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# sobrantes y entorno local
+*.patch
+repomix-output.xml
+.vercel
+.env*.local
